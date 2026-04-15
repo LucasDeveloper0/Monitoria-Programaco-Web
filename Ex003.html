@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        .galeria {
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 16px; 
+            padding: 20px; 
+            justify-content: center; 
+        }
+        .cor {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px; 
+            height: 100px; 
+            border-radius: 8px; 
+            transition: transform 0.2s;
+        }
+        .cor:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="galeria"> 
+        <div class="cor" style="background-color: coral;">Cor 1</div>
+        <div class="cor" style="background-color: teal;">Cor 2</div>
+        <div class="cor" style="background-color: gold;">Cor 3</div>
+        <div class="cor" style="background-color: slateblue;">Cor 4</div>
+        <div class="cor" style="background-color: tomato;">Cor 5</div>
+        <div class="cor" style="background-color: orchid;">Cor 6</div>
+    </div>
+</body>
+</html>
